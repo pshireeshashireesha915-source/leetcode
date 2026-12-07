@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0509-fibonacci-number) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/pshireeshashireesha915-source/leetcode/tree/master/0242-valid-anagram) |
 ## Sorting
